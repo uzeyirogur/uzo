@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy — GameMedia OS (UZØ)</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<p><a href="./">GameMedia OS</a> · <a href="terms.html">Terms of Service</a> · <a href="data-deletion.html">Data deletion</a></p>
+<h1>Privacy Policy</h1>
+<p class="meta">Effective date: 5 December 2026 · Operator: UZØ (“we”) · Contact: <a href="mailto:uzogamemedia@gmail.com">uzogamemedia@gmail.com</a></p>
+
+<h2>1. What GameMedia OS is</h2>
+<p>GameMedia OS is an internal content-operations tool operated by UZØ. It is used only by UZØ staff to manage the
+UZØ brand's own social media accounts (YouTube, TikTok, Instagram, Kick). It is not offered to the public and no
+third-party user can create an account in it. When you authorise GameMedia OS with a platform account (for example
+TikTok Login Kit or Google OAuth), you authorise UZØ's internal tool to act on that account as described below.</p>
+
+<h2>2. Data we receive from connected platform accounts</h2>
+<ul>
+<li><b>OAuth tokens</b> (access and refresh tokens) issued by the platform. They are stored encrypted (Fernet/AES)
+in our database, are never shown in the user interface, never written to logs and never shared.</li>
+<li><b>Basic account information</b>: platform account ID, username/display name, and the list of granted scopes,
+used to show which account is connected and what it is allowed to do.</li>
+<li><b>Account and post statistics</b> returned by the official APIs (for example follower count, video count,
+views, likes, comments, shares). Used only for UZØ's internal performance reports.</li>
+<li><b>Publishing records</b>: for each video we upload to our own account, the platform post/publish ID, its
+status and timestamps, so we can track processing and prevent duplicate posts.</li>
+</ul>
+<p>We request only the scopes needed for these features. For TikTok: <code>user.info.basic</code>,
+<code>user.info.profile</code>, <code>user.info.stats</code> (show the connected account and its statistics),
+<code>video.upload</code> and <code>video.publish</code> (send our own videos to our own account),
+<code>video.list</code> (statistics of our own posted videos).</p>
+
+<h2>3. Public live-stream chat used for content research</h2>
+<p>To find notable moments in public live streams, GameMedia OS reads public live chat through official platform
+APIs. For live sessions we do <b>not</b> store message texts or user identifiers: only aggregated counts per 5-second
+window (number of messages, number of distinct authors, reactions). For recordings that UZØ owns or has written
+permission to use, imported chat may be stored with a salted, one-way hash instead of the author name.</p>
+
+<h2>4. What we do not do</h2>
+<ul>
+<li>We do not sell, rent or share personal data with advertisers or data brokers.</li>
+<li>We do not use platform data to build profiles of individual viewers.</li>
+<li>We do not post, comment or send messages on behalf of any account other than UZØ's own accounts.</li>
+</ul>
+
+<h2>5. Processors</h2>
+<p>Data is processed on infrastructure controlled by UZØ. If an AI language model is enabled for translation or
+summaries, the relevant text (for example a subtitle line) is sent to Anthropic's API for processing; OAuth tokens
+and account credentials are never sent to it.</p>
+
+<h2>6. Retention</h2>
+<ul>
+<li>OAuth tokens: until the account is disconnected in GameMedia OS (tokens are then deleted and, where the platform
+offers it, revoked at the platform) or until the platform invalidates them.</li>
+<li>Statistics and publishing records: kept for internal reporting until deletion is requested (see
+<a href="data-deletion.html">Data deletion</a>).</li>
+<li>Aggregated chat counts: kept for analysis; they contain no personal data.</li>
+</ul>
+
+<h2>7. Security</h2>
+<p>Credentials and tokens are encrypted at rest, access to the tool requires an authenticated staff login, and
+administrative actions are recorded in an audit log.</p>
+
+<h2>8. Your rights and contact</h2>
+<p>You can disconnect an account at any time in GameMedia OS or in the platform's own settings (for TikTok:
+Settings and privacy → Security → Manage app permissions). To request access to or deletion of data, email
+<a href="mailto:uzogamemedia@gmail.com">uzogamemedia@gmail.com</a>. We respond within 30 days.</p>
+
+<h2>9. Google and YouTube data</h2>
+<p>GameMedia OS uses YouTube API Services. By connecting a YouTube channel you also agree to the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and Google's use of data is described in the
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p>With the Google scopes you grant, GameMedia OS reads the connected UZØ channel's identity (channel ID and title),
+uploads videos that UZØ staff explicitly approved to that same channel, sets their privacy/schedule and thumbnail, and
+reads channel and video statistics (YouTube Data API and YouTube Analytics API) for internal reports. It does not access
+any other user's private data. GameMedia OS's use and transfer of information received from Google APIs adheres to the
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+including the Limited Use requirements. Google user data is never sold, used for advertising or transferred to third
+parties, and is not used to train AI models.</p>
+<p>You can revoke GameMedia OS's access at any time on the
+<a href="https://myaccount.google.com/permissions">Google security settings page</a>; tokens are also deleted when the
+channel is disconnected in GameMedia OS. Stored API data (statistics and publishing records) is deleted on request
+(see <a href="data-deletion.html">Data deletion</a>).</p>
+<h2>10. Changes</h2>
+<p>We will update the effective date above when this policy changes.</p>
+</main></body></html>
